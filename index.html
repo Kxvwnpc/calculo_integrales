@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Integrales</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Calculadora de Integrales</h1>
+        
+        <div class="type-selector">
+            <button class="type-btn active" onclick="setIntegralType(2)">Integral Doble</button>
+            <button class="type-btn" onclick="setIntegralType(3)">Integral Triple</button>
+        </div>
+
+        <div id="integralDisplay"></div>
+
+        <div class="function-builder">
+            <h3>Constructor de Función</h3>
+            <div class="button-grid">
+                <button class="func-btn" onclick="insertSymbol('x')">x</button>
+                <button class="func-btn" onclick="insertSymbol('y')">y</button>
+                <button class="func-btn" onclick="insertSymbol('z')">z</button>
+                <button class="func-btn" onclick="insertSymbol('^')">x^n</button>
+                <button class="func-btn" onclick="insertSymbol('sqrt()')">√</button>
+                <button class="func-btn" onclick="insertSymbol('sin()')">sin</button>
+                <button class="func-btn" onclick="insertSymbol('cos()')">cos</button>
+                <button class="func-btn" onclick="insertSymbol('tan()')">tan</button>
+                <button class="func-btn" onclick="insertSymbol('exp()')">e^x</button>
+                <button class="func-btn" onclick="insertSymbol('log()')">ln</button>
+                <button class="func-btn" onclick="insertSymbol('+')">+</button>
+                <button class="func-btn" onclick="insertSymbol('-')">-</button>
+                <button class="func-btn" onclick="insertSymbol('*')">×</button>
+                <button class="func-btn" onclick="insertSymbol('/')">÷</button>
+                <button class="func-btn" onclick="insertSymbol('()')">( )</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="calc-btn" onclick="calculateIntegral()">🚀 Calcular Integral</button>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="apps.js"></script>
+</body>
+</html>
